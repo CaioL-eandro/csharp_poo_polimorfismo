@@ -1,0 +1,14 @@
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\bin\Debug\net9.0\PraticandoCSharp.exe
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\bin\Debug\net9.0\PraticandoCSharp.deps.json
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\bin\Debug\net9.0\PraticandoCSharp.runtimeconfig.json
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\bin\Debug\net9.0\PraticandoCSharp.dll
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\bin\Debug\net9.0\PraticandoCSharp.pdb
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\PraticandoCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\PraticandoCSharp.AssemblyInfoInputs.cache
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\PraticandoCSharp.AssemblyInfo.cs
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\PraticandoCSharp.csproj.CoreCompileInputs.cache
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\PraticandoCSharp.dll
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\refint\PraticandoCSharp.dll
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\PraticandoCSharp.pdb
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\PraticandoCSharp.genruntimeconfig.cache
+C:\Users\caiol\Desktop\Praticando C#\PraticandoCSharp\obj\Debug\net9.0\ref\PraticandoCSharp.dll
